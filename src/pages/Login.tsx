@@ -137,7 +137,8 @@ export const Login: React.FC = () => {
 
         {/* Footer info */}
         <div className="text-center mt-6 text-slate-500 text-[11px]">
-          Mazhathulli Publications © 2026 • Powered by Laravel 11 & React
+          Mazhathulli Publications © 2026 
+          {/* • Powered by Laravel 11 & React */}
         </div>
       </div>
     </div>

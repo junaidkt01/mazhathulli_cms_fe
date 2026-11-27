@@ -1,6 +1,7 @@
 import { Book, DropletProduct, Order, Article, Course, Enquiry, AdminUser } from '../types';
 
-const API_BASE = 'http://localhost:8000/api/v1';
+const API_BASE = 'https://graceful-powderblue-viper-50.hostingersite.com/api/v1';
+// const API_BASE = 'http://localhost:8000/api/v1';
 
 const getHeaders = () => {
   const token = localStorage.getItem('mazhathulli_cms_token');
